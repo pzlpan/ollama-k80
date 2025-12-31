@@ -10,6 +10,6 @@ Get up and running with large language models.
 
 Added support for CUDA V11/Tesla K80
 
-Latest version:v0.10.0 rc2
+Latest version:v0.13.5
 
 Please refer to the official develop documentation for compilation.
